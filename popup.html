@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>YT Clip Trimmer</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="brand">
+          <img src="icons/icon48.png" alt="Logo" class="logo" />
+          <div>
+            <h1>YT Clip Trimmer</h1>
+            <p class="subtitle">Side-panel segment selector</p>
+          </div>
+        </div>
+      </header>
+
+      <section id="active-section" class="card hidden">
+        <div class="video-title" id="video-title">YouTube Video</div>
+        <div class="stats">
+          <div class="stat">
+            <span class="stat-label">Start</span>
+            <span class="stat-val" id="stat-start">00:00</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">End</span>
+            <span class="stat-val" id="stat-end">00:00</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Clip</span>
+            <span class="stat-val accent" id="stat-clip">00:00</span>
+          </div>
+        </div>
+
+        <button id="toggle-panel-btn" class="btn btn-primary">
+          Turn Off Side Panel
+        </button>
+
+        <div class="row">
+          <button id="set-start-btn" class="btn btn-secondary">Set Start Now</button>
+          <button id="set-end-btn" class="btn btn-secondary">Set End Now</button>
+        </div>
+      </section>
+
+      <section id="inactive-section" class="card">
+        <p class="empty-msg">
+          Open any YouTube video to use the side panel beside the player, select your start and end times, and save or download just that clip.
+        </p>
+        <button id="open-yt-btn" class="btn btn-primary">Open YouTube</button>
+      </section>
+
+      <section class="card">
+        <div class="section-head">
+          <span>Saved Clips</span>
+          <span class="badge" id="total-clips-badge">0</span>
+        </div>
+        <div id="recent-clips" class="clips-list"></div>
+      </section>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
