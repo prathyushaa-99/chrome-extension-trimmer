@@ -21,4 +21,20 @@ Watch any YouTube video and pick a **Start Time** and **End Time** right beside 
 5. Select the extracted **`youtube-clip-trimmer`** folder (the folder that contains `manifest.json`).
 6. Open any YouTube video — the **YT Clip Trimmer** panel appears right beside the video!
 
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Chrome Extension APIs
+- MediaRecorder API
+
+## Project Purpose
+
+This project was developed to make YouTube video clipping easier by allowing users to select specific video segments and download only the required portion instead of the entire video.
+
+## Developer
+
+Kampati Prathyusha
+
 > **Note:** Chrome's Developer Mode "Load unpacked" loads the unzipped folder. The `.zip` file is provided so you can easily keep, share, or upload the packaged extension.
